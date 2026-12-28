@@ -1406,31 +1406,6 @@
     ]
   },
   {
-    "dedupeKey": "job:a751d56f-641f-4e40-8436-6b374e5d4a3a",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "Software Development Intern - Summer 2027 Internship",
-    "applyUrl": "https://www.landed.jobs/jobs/a751d56f-641f-4e40-8436-6b374e5d4a3a?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3Aa751d56f-641f-4e40-8436-6b374e5d4a3a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [
-      "Java",
-      "C#"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:c4ea0805-606a-4859-b359-82e57ac622f3",
     "companyId": "company_5def14c5ef002f14c05286870f7061c4",
     "company": "Moderna",
@@ -1577,6 +1552,28 @@
       "Docker",
       "AI agents"
     ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:24574912-4c40-492a-b4a4-be66c7778ac6",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "2027 Summer Internship - Embedded Software",
+    "applyUrl": "https://www.landed.jobs/jobs/24574912-4c40-492a-b4a4-be66c7778ac6?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3A24574912-4c40-492a-b4a4-be66c7778ac6",
+    "location": "Schaumburg, IL",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [],
     "posted": "2026-12-10T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
@@ -1743,28 +1740,6 @@
       "JavaScript",
       "Java"
     ],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2f9d4ea5-9b99-490c-a2a6-539a88a5e050",
-    "companyId": "company_96984f4284b918de31bf8e0fff6fabad",
-    "company": "Philips",
-    "companyDomain": "philips.com",
-    "role": "Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/2f9d4ea5-9b99-490c-a2a6-539a88a5e050?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3A2f9d4ea5-9b99-490c-a2a6-539a88a5e050",
-    "location": "Bothell, WA",
-    "locations": [
-      "Bothell, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [],
     "posted": "2026-12-09T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
@@ -2288,6 +2263,72 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:2d237c47-cc01-40eb-920c-0cfd6cb2802e",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Functional Genomics (Automation)",
+    "applyUrl": "https://www.landed.jobs/jobs/2d237c47-cc01-40eb-920c-0cfd6cb2802e?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3A2d237c47-cc01-40eb-920c-0cfd6cb2802e",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "computer vision",
+      "Python",
+      "LLM"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:ad2df94a-412a-4180-a6a7-96e81270db18",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development Sciences",
+    "applyUrl": "https://www.landed.jobs/jobs/ad2df94a-412a-4180-a6a7-96e81270db18?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3Aad2df94a-412a-4180-a6a7-96e81270db18",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c51e310a-e968-4c70-afe8-5ea896908a4b",
+    "companyId": "company_e9c20ad5a33a7c1aedbb30ec693c4ec4",
+    "company": "Endeavor Health",
+    "companyDomain": "endeavorhealth.org",
+    "role": "Summer Undergraduate Research Internship",
+    "applyUrl": "https://www.landed.jobs/jobs/c51e310a-e968-4c70-afe8-5ea896908a4b?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3Ac51e310a-e968-4c70-afe8-5ea896908a4b",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:e4c64ed0-644b-437f-be2d-4a295d3aa9a5",
     "companyId": "company_f189c29f49b6a892b7589675225153ca",
     "company": "Meijer",
@@ -2443,48 +2484,6 @@
     "level": "intern",
     "skills": [],
     "posted": "2026-12-23T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ce71fd4a-a755-47aa-8aa3-20e15dd0818d",
-    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
-    "company": "Genentech",
-    "companyDomain": "gene.com",
-    "role": "2027 Summer Intern: Research Pathology; Histopathology",
-    "applyUrl": "https://www.landed.jobs/jobs/ce71fd4a-a755-47aa-8aa3-20e15dd0818d?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3Ace71fd4a-a755-47aa-8aa3-20e15dd0818d",
-    "location": "South San Francisco, CA",
-    "locations": [
-      "South San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-23T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:026296f3-58a0-4500-9373-2756a1d23704",
-    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
-    "company": "Genentech",
-    "companyDomain": "gene.com",
-    "role": "2027 Summer Intern - Computational Biology and Medicine (gRED)",
-    "applyUrl": "https://www.landed.jobs/jobs/026296f3-58a0-4500-9373-2756a1d23704?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3A026296f3-58a0-4500-9373-2756a1d23704",
-    "location": "South San Francisco, CA",
-    "locations": [
-      "South San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4187,6 +4186,26 @@
     "location": "Glen Allen, VA",
     "locations": [
       "Glen Allen, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:16de13d2-c83d-491e-844c-1a93faccbbc1",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Summer 2027 Cloud Services Internship",
+    "applyUrl": "https://www.landed.jobs/jobs/16de13d2-c83d-491e-844c-1a93faccbbc1?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3A16de13d2-c83d-491e-844c-1a93faccbbc1",
+    "location": "US",
+    "locations": [
+      "US"
     ],
     "remote": "",
     "region": "us",
@@ -7226,30 +7245,6 @@
     "level": "intern",
     "skills": [],
     "posted": "2026-11-12T20:26:29.782Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:8d1c7207-893a-4118-b785-485eaaa44eb2",
-    "companyId": "company_676d22b7e845359f3238b3cc03cffebd",
-    "company": "Xcimer",
-    "companyDomain": "xcimer.energy",
-    "role": "Summer 2027 Internship - Experimental Lasers (Undergraduate)",
-    "applyUrl": "https://www.landed.jobs/jobs/8d1c7207-893a-4118-b785-485eaaa44eb2?utm_source=github&utm_medium=referral&utm_campaign=github-summer-2027-ai-internships&utm_content=job%3A8d1c7207-893a-4118-b785-485eaaa44eb2",
-    "location": "Denver, CO",
-    "locations": [
-      "Denver, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-11-12T20:00:16.361Z",
     "companyTier": "C",
     "companyBadges": [
       "Series A"
